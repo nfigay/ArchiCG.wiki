@@ -195,3 +195,27 @@ E.g. applying the checker to the initially loaded graph, we can see that some of
 This allows to change mode related to being able by double clicking on a node to open the URL contains in the property “url” of the node. If the property doesn’t exist, nothing happens.
 
 By default, it is not activated. Clicking on “Change mode” change the mode from “deactivated” to “activated” and from “activated” to “deactivated”. It is possible to change the name of the property containing the URL using the Navigation tool.
+
+# Tools
+
+## archicgEditor
+
+## ACGTraversal
+
+## ACGDegrees
+
+## PropertyColoredMap
+
+## Coloring
+
+## GraphAsMatrix
+
+## Fcose
+
+## URLNavigation
+
+## Timeline
+
+## Complexity
+
+## PivotTable
