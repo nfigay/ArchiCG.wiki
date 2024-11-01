@@ -182,7 +182,6 @@ This menu proposes to set ability to Undo/Redo to “On” or to “Off”. When
 The functionality is particularly helpful if willing to correct a mistake when tagging or deleting nodes
 Let’s note that undo/redo for graph rearrangement is not working very well, and that creation of several nodes in one time (with Do button of the ArchiMateCGEditor tool) is split in several operations for the do/undo, and not in the single operation. So the functionality is subject to improvement and extension of the considered actions which are subject to do/undo.
 
-### Clear
 
 ## ArchiMate relationships rules
 
@@ -196,9 +195,3 @@ E.g. applying the checker to the initially loaded graph, we can see that some of
 This allows to change mode related to being able by double clicking on a node to open the URL contains in the property “url” of the node. If the property doesn’t exist, nothing happens.
 
 By default, it is not activated. Clicking on “Change mode” change the mode from “deactivated” to “activated” and from “activated” to “deactivated”. It is possible to change the name of the property containing the URL using the Navigation tool.
-
-
-
-
-
-
