@@ -1,4 +1,4 @@
-# About ArchiCG
+About ArchiCG
 
 Clicking on this menu display a short presentation of ArchiMateCG.
 
