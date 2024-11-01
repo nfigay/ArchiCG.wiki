@@ -6,8 +6,7 @@
 
 ## Chapter 2: Using the Tool
 - [Interacting with the graph](./Interacting-Graph)
-- [Interacting with the graph](./Interacting-Graph)
-
+- [Exploration of the menu](./Exploration-of-the-menu)
 
 ## Chapter 3: Advanced Topics
 - [Usage for architects dealing with architectural representation using ArchiMate language](./archimate)
