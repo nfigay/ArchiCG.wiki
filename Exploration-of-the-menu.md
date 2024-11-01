@@ -252,15 +252,158 @@ Let’s select a node and click on << Calculate from selected node.
 Cf. Colorizing a graph according to the values of a given data property.
 
 ## Coloring
+This tool provides a very simple feature: ability to choose a colour to be applied to the background of the selected nodes.
+It is planned to extend it in order to provide more features for changing the colours of graph elements, driven by the value it brings.
+In the following figure, you can see the button for choosing the colour to be applied to a selection. Or this, click on the button for “Color for selected”, and it will make a colour chooser appear. Then select elements of the graph and click on the Tag button. It will change the background colour of expanded compound nodes.
 
 ## GraphAsMatrix
+In graph theory and computer science, an adjacency matrix is a square matrix used to represent a finite graph. The elements of the matrix indicate whether pairs of vertices are adjacent or not in the graph. This is an alternative way to visualize a graph, preventing the “hairball” views, i.e. too many arcs on a graph making it difficult to visualize a graph. It not accurate for identifying paths between nodes, a matrix makes it easier to make visible other kinds of complex information, in particular when coupled with advanced interactive dynamic visualization.
+
+The proposed tool here replaces the Adjacency Matrix tool proposed in previous version, as a complete rethinking and new development. The rational and approach are explained in the chapter “The Matrixes in ArchiMateCG”.
+This is an alpha tool aiming at exploring how to make an accurate usage of such technics for supporting enterprise architects (and other stakeholders) activities.
+
+When selecting it, the dedicated toolbar appears on the left pan, allowing to select the order which be used for the elements of the scales (mainly name at this stage). After selecting elements on the graph, it is then possible to click on the “Apply” button. A matrix will then be displayed on the central pan, replacing the graph. Clicking “Switch” allows to switch between graph and matrix representations.
+
+The button “Matrix Kind” aims at selecting the kind of matrix to be created. At this stage, only one is proposed, “BOR” (Binary Oriented Relations matrix). Others will be proposed in the next versions.
+The button “Include leaves” when selected indicates that lines are created even for nodes without outgoing relations (could be of use for analysis, and for future functionalities related to create relations directly by interacting with the matrix).
+
+The button “Include roots” when selected indicates that column are created even for nodes without incoming relations (could be of use for analysis, and for future functionalities related to create relations directly by interacting with the matrix).
+
+The buttons “Column order” and “Lines order” allow to select what defines the order of lines and columns: name, count or group.
+*  “Name” corresponds to the label of the node.
+* “Count” corresponds to the number of outgoing relations for the source nodes (lines), to the number of incoming relations for the target nodes (columns)
+* “Group” is using a property named “” for the nodes
+
+The following figure shows the resulting matrix, each colored square indicating that a relation or severall exist between the model element at the row level (source) and the model element at the column level (target), and the reverse.
+
+For the current version:
+* The matrix considers displayed model elements (nodes) and oriented relationships(edges), with source nodes at left side and target at the top side.
+* Different colors reflects different numbers of relation, but the legend is not provided. When the mouse is over a cell, the number of relationships is displayed, and the source and target labels are highlighted (headers of line and columm
+* On the top left side of the pane of the matrix, the kind of displayed matrix plus information about the displayed matrix are displayed. The intention is that it will be be part of futur exports as images or SVG, when the functionality will be provided, in order preventing producing matrixes without explicit description of what it contains. It indicates
+* the kind of elements provided as source (lines) and target (columns), plus the considered type of relationships (all the visible ones per default, but it is possible to constraints the ones which are displayed)
+* Value for cell colors indicate what was used in order to define the colors, by default the Number of relations, which is the only available for this version. Several others will be proposed in the next versions, such as value which allows to calculate the shortest path or any other relevant typed property for coloring the cells.
+* display of roots or nodes
+
+When clicking a cell, the number and the list of relationships is displayed.
+
+Limitations
+
+Currently, all the visible edges are considered, including those which are 1) collapsed edges, which are representing a set of edges between a source and a target in a more “condensed” way. 2) Edges between upper visible collapsed parents of contained elements. This makes the produced matrixes not always accurate. So when clicking a node, the list doesn’t consider the collapsed edges or edges created between upper visible collapsed parents of related nodes. 
+
+This opens the question of distinguishing the actual relations and the edges which are not actual relations, created for simplified visualisations of the compound graphs representing the model.
+
+When some nodes don’t have labels, no label is provided as line or column header. It should be managed for more visibility.
+
+There is no way to distinguish in the production of the matrix between compound nodes and simple nodes on the matrix. There is also no way to distinguish between containments representing nested model elements (e.g. a model element within a package) or a composition relationship. This should be considered when building the matrix.
+
+So at this stage, the matrix tool is mainly useable when having no collapsed edges and no edges derived from relationships between nested nodes within collapsed parents.
+
+For responding to precise questions of an architect, it should be considered some types of model elements as sources and some types of model elements as target, and eventually some type(s) of relations or nesting. It is not possible to parameterize them from the matrix tool, the filtering is to be made before on the graph, showing only what we want to be considered.
+
+Planned extensions
+* Considerations of edges representing relationships and those resulting from graphs with some collapsing (cf. limitations)
+* Ability to filter and address separately the edges resulting from collapsing
+* Extended Dynamic filtering of the matrix content
+* More choices for Rows/columns sorting
+* Matrix for compound graphs with collapse and expand capabilities, similar to the graph one.
+* More properties considered for values calculation or display at the intersection of the lines and columns.
+* Parameterizing from the toolbar or from the palette which types of elements are in the matrix
+* Integration of legends, which should be Property Coloring Tool similar…
+This tool is alpha.
 
 ## Fcose
 
+Fcose is the main ArchiMateCG used layout among those proposed for Cytoscape.js.
+
+“fCoSE (pron. "f-cosay", fast Compound Spring Embedder), is a faster version of our earlier compound spring embedder algorithm named CoSE, implemented as a Cytoscape.js extension by i-Vis Lab in Bilkent University… fCoSE layout algorithm combines the speed of spectral layout with the aesthetics of force-directed layout. fCoSE runs up to 2 times as fast as CoSE while achieving similar aesthetics.” (fCose GitHub project)
+This Cytoscape.js layout extension comes with many options, which are not always easy to understand when willing to parameter it properly for usage with ArchiMateCG, despite some online demonstrators. Default options are:
+* Qu* ality: "default"- Use random node positions at beginning of layout if this is set to false, then quality option must be "proof". Possible values are 1)'draft' which only applies spectral layout 2)'default' which improves the quality with incremental layout (fast cooling rate) 3) 'proof' which improves the quality with incremental layout (slow cooling rate)
+* Randomize: true - Whether or not to animate the layout
+* Animate: true - Duration of animation in ms, if enabled animationDuration: 1000
+* Easing of animation, if enabled animationEasing: undefined
+* Fit: true - Fit the viewport to the repositioned nodes
+* Padding: 30- Padding around layout
+* NodeDimensionsIncludeLabels: false - Whether to include labels in node dimensions. Valid in "proof" quality
+* UniformNodeDimensions: false - Whether or not simple nodes (non-compound nodes) are of uniform dimensions
+* PackComponents: true - Whether to pack disconnected components - Cytoscape-layout-utilities extension should be registered and initialized
+* step: "all"- Layout step - all, transformed, enforced, cose - for debug purpose only
+/* spectral layout options */
+* samplingType: true -False for random, true for greedy sampling
+* sampleSize: 25 - Sample size to construct distance matrix
+* nodeSeparation: 75 - Separation amount between nodes
+* piTol: 0.0000001- Power iteration tolerance
+/* incremental layout options */
+* nodeRepulsion: node => 4500 - Node repulsion (non overlapping) multiplier
+* idealEdgeLength: edge => 50 - Ideal edge (non nested) length
+* edgeElasticity: edge => 0.45 - Divisor to compute edge forces
+* nestingFactor: 0.1 - Nesting factor (multiplier) to compute ideal edge length for nested edges
+* numIter: 2500 -Maximum number of iterations to perform - this is a suggested value and might be adjusted by the algorithm as required
+* tile: true – for enabling tiling
+* tilingPaddingVertical: 10 - Represents the amount of the vertical space to put between the zero degree members during the tiling operation(can also be a function)
+* tilingPaddingHorizontal: 10 - Represents the amount of the horizontal space to put between the zero degree members during the tiling operation(can also be a function)
+* gravity: 0.25 - Gravity force (constant)
+* gravityRangeCompound: 1.5 - // Gravity range (constant) for compounds
+* gravityCompound: 1.0 - Gravity force (constant) for compounds
+* gravityRange: 3.8 -Gravity range (constant)
+* initialEnergyOnIncremental: 0.3 - Initial cooling factor for incremental layout
+/* constraint options */
+* fixedNodeConstraint: undefined - Fix desired nodes to predefined positions
+* [{nodeId: 'n1', position: {x: 100, y: 200}}, {...}]
+* alignmentConstraint: undefined - Align desired nodes in vertical/horizontal direction
+* {vertical: [['n1', 'n2'], [...]], horizontal: [['n2', 'n4'], [...]]}
+* relativePlacementConstraint: undefined - // Place two nodes relatively in vertical/horizontal direction
+* [{top: 'n1', bottom: 'n2', gap: 100}, {left: 'n3', right: 'n4', gap: 75}, {...}]
+
+Note: fixed node constraints are widely used for producing ArchiMateCG animations.
+
+The goal of this tool is to be able to modify and to apply Fcose parameters, in order to experiment the effect. It is targeted to be able to save and to load the defined options in order the users to parameter Fcose layout as they wish, without having to program. It will also be possible sharing the parameterization files between users.
+
+Note: as this time, “Import” and “Export” are not yet implemented, it will in a future version.
+All the parameters are those provided in the options which can be defined for Fcose. The initial value are the default values for these parameters.
+
+When modified, it is possible them to “save” them: they will replace the current parameters for Fcose for the current running ArchiMateCG session (i.e. till it will be closed or reloaded with the Web navigator).
+
+The initial default values can be restored using the button “Restore default”.
+
+“Run” will apply the layout on the current graph. It allows to see the differences coming from the change made on the parameters.
+Those parameters are documented on the Fcose GitHub project, but is not so easy to clearly understand what their effect are. Making it possible to experiment before to keep the proper configuration is the intent of the Fcose tool.
+
+This tool is more a utility for helping assessing and parameterizing the layout algorithm used for compound graphs.
+
 ## URLNavigation
 
+This tools aims at activating URL navigation and at indicating which property of nodes or edges is to be used for navigation.
+
+By default, the navigation is not activated. This is due in particular to the potential security constraints making navigation to external resources forbidden. It can be activated (and deactivated) using the top menu Parameters>>URL Navigation.
+
+The button “Activate Navigation” is an alternative way to activate the navigation.
+
+The field “URL property” allows to change the name of the property used in order to find the URL which will be open by double clicking. Let’s click on >> in order to register the change.
+
 ## Timeline
+This is a tool proposed since version 1.0.20. It aims at exploring time aspect with Enterprise Architecture and ArchiMateCG.
+
+This first alpha version proposes a pane with a selector for each time related properties: planned start and end data, and actual start and end data, with a proposed default and only proposed names “plan_start_date”, “plan_end_date”, “actual_start_date” and “actual_end_date”.
+When pushing “Apply” button, it creates the timeline with as content all the model elements which have these two values fulfilled. The format must be aaaa-mm-dd (aaaa for year, mm for month and dd for day). In order to display or to hide it, the “Show” button is to be used.
+
+The timeline is the integration of the timeline of vis.js. When having the mouse over the timeline and rolling down or up, it changes the time scale. When clicking on the timeline having the click button down, it is possible to make the timescale moving back in the past of forward in the future.
+
+The size of the timeline feature is 25% of the height. When many elements, it is possible to make the timescale move up or down when overflow.
+
+New features will be added driven by value creation, relying on the visualisation component integrated so far and being a basis for capturing needs.
+
+The current version is alpha.
 
 ## Complexity
 
+This tools aims at introducing a set of icons with a dedicated palette in order to illustrate the complexity of the current digital world and of the current products which are connected all along their lifecycle, being physically or virtually.
+
+It allow to illustrate automotive industry, space industry, civilian aeronautic industry, town surveillance ... but also the main software product and industrial approach related to product data.
+
+The current version if alpha.
+
 ## PivotTable
+
+PivotTable tool is about taking advantage of a javascript library dedicated to pivot table, for displaying matrixes or pivot table from the compound graph.
+
+The current version is alpha
