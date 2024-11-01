@@ -198,13 +198,58 @@ By default, it is not activated. Clicking on “Change mode” change the mode f
 
 # Tools
 
+Tools is a feature supports a modular approach and extensibility for ArchiCG.
+
+It comes with a specific toolbar which appears on the Left Panel and provides access to particular functionalities. The initial panel is also the first tool proposed in the tool list, ArchiCGEditor.
+
 ## archicgEditor
+
+The ArchiCGEditor default tool panel provides access to many command allowing to quickly manipulate the graph, being for filtering or for edition, as reflected in the next figure.
+
+The “Create Node” button creates a new node with Label and Node Type as defined in the panel. 
+
+If no graph node selected or if several nodes are selected, the new created node is a top node. 
+
+If one node is selected, the created node is a contained node of the selected node.
+
+With the “Do” button, several nodes are created with the Node type indicated on the tool pan. 
+
+The number of created nodes correspond to “Number of iterations”.
+
+The label is constituted of the type name, followed with “-“and with a string having the length indicated in the pan, and a number created from the start, field and number of iterations field. 
+
+For each iteration, the number is start+step*currentIteration, prefixed with as many “0” as needed for reaching length.
+
+E.g. with start =1, step=2, length=3, number of iterations=3 and Node Type =”grouping”, 3 nodes will be created having for type “grouping” and with labels “groupin-001”, “grouping-003” and “grouping-005”. This functionality is useful when willing to create several nodes from ArchiMateCG, completing a legacy graph or creating it from scratch.
+
+Note: other ways to quickly generate a graph including both nodes and edges are under study, being from legacy data (e.g. using CVS data) or from graph generators (e.g. for data generator for testing).
+“Randomize” button allows to indicate if collapse or expand actions are to rearrange randomly the graph when performing changes on the graph or not.
+
+Hide and Delete can be performed on what is selected, on what is unselected or on the whole (visible) graph (same commands than then on the menu “graph manipulation”).
+
+Label, Node type and Edge type are fields linked to global variables, which are used by Tag buttons (applied on current selection) and “Create Nodes”.
+
+Property Type and Property Value fields can be used together for creating a property with the indicated type and value on the selected nodes, or to remove a given property on the selected, unselected of all nodes having the same property name than the one indicated on the field “Property Type”. (This operation is currently no subject to Undo/Redo).
+
+The “Filter Expression” field allows to give an expression that will be used for selecting graph elements corresponding to this expression when clicking the associated “Select” button. The used language is the one coming Cytoscape.js, and is reflected on the section “Filtering with filter expression”
+
+New extensions have been added which are described in the next pages.
 
 ## ACGTraversal
 
+This is a search toolbar, based on graph specific algorithm, allowing to search and select neighbourhood and shortest path (cf. “Searching with graph analytics” for detailed usage description).
+
 ## ACGDegrees
 
+This is a tool allowing to calculate the degrees (as defined by graph theory) of a node or of a set of nodes. This also shows the built in functionalities that Cytoscape.js provides to ArchiMateCG. Degrees calculation is a feature which can be used for more sophisticated analysis.
+The toolbar allows to calculate degrees for:
+* A single node. It provides degree, in degree out degree, including (IL) or not loops.
+Let’s select a node and click on << Calculate from selected node.
+* For a selection, all the visible graph or the full graph, the calculated degrees, including loops (IL) or not, are total, min and max degrees, plus min and max in and out degrees.
+
 ## PropertyColoredMap
+
+Cf. Colorizing a graph according to the values of a given data property.
 
 ## Coloring
 
