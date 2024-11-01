@@ -6,8 +6,7 @@
 
 ## Chapter 2: Using the Tool
 - [Interacting with the graph](./Interacting-Graph)
-- [About ArchiCG](./About-ArchiCG)
-- [Files](./Files)
+- [Interacting with the graph](./Interacting-Graph)
 
 
 ## Chapter 3: Advanced Topics
