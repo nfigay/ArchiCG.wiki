@@ -1,4 +1,4 @@
-ArchiCG is a solution aiming at assessing the value of using Architectural Description relying on  Interactive Compound Graphs for the various stakeholders involved in architecting the enterprises or the products for their digitalisation and who adopted standard visual modeling languages such as the ArchiMate language.
+**ArchiCG** is a solution aiming at assessing the value of using Architectural Description relying on  Interactive Compound Graphs for the various stakeholders involved in architecting the enterprises or the products for their digitalisation and who adopted standard visual modeling languages such as the ArchiMate language.
 
 ArchiCG aims at serving actors dealing with End to End Digital Processes, Model Based System Engineering, Product Lifecycle Management industrial approach (as defined by CIMDATA) and Interoperability of Enterprise Application.
 For this, ArchiCG supports creation of advanced interactive compound graphs visualisation and algorithms in order to analyse architecture descriptions and blueprints produced using visual standardized or specific languages, such as ArchiMate.
@@ -17,4 +17,4 @@ Thanks to:
 * Brice Fayolle, Celine Boudou, Matthieu Ladjyn who provided feedbacks in terms of value and potential usage
 * Thierry Cordier who provided many specifications for use cases with value creation for solution architects and specification of export scripts from Enterprise Architects in order to support these use cases
 * Phil Beauvoir and Jean-Baptiste Sarrodie, the authors of Archi® which is an actual source of inspiration in terms of ArchiMate modeling, and of models by relying on the associated jArchi scripting plugin as easy way for data exchange between Archi® and ArchiCG
-* ****Max Franz and the development team of Cytoscape.js who have been producing an incredible library in terms of advanced visualisation and processing of interactive compound graphs. Cytoscape.js has been heavily used as an enabling library for ArchiCG.
+* Max Franz and the development team of Cytoscape.js who have been producing an incredible library in terms of advanced visualisation and processing of interactive compound graphs. Cytoscape.js has been heavily used as an enabling library for ArchiCG.
