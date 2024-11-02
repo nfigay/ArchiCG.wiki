@@ -17,7 +17,7 @@ The potential intended usages with value creation are:
 1. Graph visualization and querying with Ontograph
 1. Querying with DL queries
 
-As illustration, the ArchiMateCG graph model opened when starting ArchiCG, which provides an ArchiCG architectural description of ArchiCG itself, was exported in OWL.
+As illustration, the ArchiCG graph model opened when starting ArchiCG, which provides an ArchiCG architectural description of ArchiCG itself, was exported in OWL.
 
 ![image](https://github.com/user-attachments/assets/a5083137-b41c-4ade-8600-915329b181f5)
 
@@ -55,11 +55,11 @@ The following figure illustrates what an ArchiMate definition in OWL could looks
 
 They can be more or less complete, including or not structural and semantic rules, including or not the definition of the language constructs, containing or not ArchiMate concepts which are not part of the visual language, or finally being formalized to such or such OWL profile, each profile proposed by OWL being dedicated to such or such family of technologies with different performances, but also with specific constraints on the OWL language constructs to be used. Let’s consider OWL specifications or tutorials for knowing more about it.
 
-# The ArchiMate ontologies provided with ArchiMateCG
+# The ArchiMate ontologies provided with ArchiCG
 
 Several formalizations of ArchiMate in OWL have been produced over the time with various purpose. Let's contact Dr Nicolas Figay through Github.
 
 # Perspectives of evolution for ArchiCG
 
-* Usage taking advantage of inferencing (make some implicit links explicit based on rules and using reasoning, before to apply traversal of graphs for calculating weights, distances, etc. It implies that it should be possible to import OWL files containing ArchiMate constructs typed individuals in ArchiMateCG
+* Usage taking advantage of inferencing (make some implicit links explicit based on rules and using reasoning, before to apply traversal of graphs for calculating weights, distances, etc. It implies that it should be possible to import OWL files containing ArchiMate constructs typed individuals in ArchiCG
 * Decorating a compound graph with object properties defined by ontologies…
