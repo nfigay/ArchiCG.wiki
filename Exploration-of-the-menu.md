@@ -1,10 +1,19 @@
 # About ArchiCG
 
+<img width="109" alt="image" src="https://github.com/user-attachments/assets/b9b3ecba-8bd8-4d51-b4f7-698db290122d">
+
+
 Clicking on this menu display a short presentation of ArchiMateCG.
+
+<img width="798" alt="image" src="https://github.com/user-attachments/assets/3920c976-19fe-4e92-b365-58e4b66f68d5">
+
 
 # File
 
 This menu allows to load or save ArchiMateCG Compound graphs, to import or export graphs on various format or to save graphs as images.
+
+<img width="118" alt="image" src="https://github.com/user-attachments/assets/914d8c3d-e306-4762-b085-4fff3c8d96a0">
+
 
 ##  Load
 
@@ -20,6 +29,8 @@ Clicking on this menu opens a popup window proposing the name “myGraph” with
 
 ##  Import
 
+<img width="121" alt="image" src="https://github.com/user-attachments/assets/a215368f-3bca-4888-b9bc-399c9ad55953">
+
 Import allows importing files with various provenances.
 
 ### jArchi
@@ -34,6 +45,8 @@ These are XML files structured according to the schemas defined by the Open Grou
 
 ## Export
 
+<img width="125" alt="image" src="https://github.com/user-attachments/assets/98454753-2d9d-4367-b2b4-aa68ad719406">
+
 Export to various format and exchange protocols.
 
 ### CSV
@@ -45,12 +58,20 @@ Clicking on this menu allows to export the content of the current selection, as 
 Clicking on this menu allows to export the content of the current selection as an OWL file with the JSON LD syntax. It indicated the import of an OWL file derived from the ArchiMate Language extended with ArchiMateCG concepts and eventually used specialization and data/object properties if willing to use them with reasoners. All properties not defined as properties in this file are included as annotations. More details on intended usage with Protégé are providing latter in a dedicated section.
 
 ## Save as Image
+
+<img width="122" alt="image" src="https://github.com/user-attachments/assets/0f1a0d2e-aef2-43e9-8881-14ae3ded6ce5">
+
 Through this menu, it is possible to save the current graph as an image, what is on the pane (view) or the whole graph (full) if the pane shows only a part of the graph. PNG, JPG and SVG formats are supported. The image is downloaded in the download folder of the navigator.
 
 # Compound Graphs
+
+<img width="153" alt="image" src="https://github.com/user-attachments/assets/5fd26df5-2043-4e80-96a7-b7d2a77bef89">
+
 This menu gives access to operations related to manipulation of compound graphs, with ability to collapse or expand nodes and graphs, and eventually to create compound nodes around a set of selected nodes.
 
 ## Collapse all nodes
+
+<img width="211" alt="image" src="https://github.com/user-attachments/assets/93dad598-ff85-4213-a9fe-987060d29a84">
 
 All the nodes are collapsed, and only the nodes without parents and their relationships, including those between their child nodes. The layout is reorganized.
 
@@ -86,6 +107,8 @@ The nodes are created all to the same fixed position, and it is needed to relaun
 
 # Edges
 
+<img width="212" alt="image" src="https://github.com/user-attachments/assets/644bb25c-9dbe-4a8e-9105-fc703e996f76">
+
 ## Collapse all edges
 
 All the edges between two nodes are replaced by a single edge, with indication of the number of edges it replaces.
@@ -107,6 +130,7 @@ The collapsed edges between selected nodes are collapsed.
 The edges between selected nodes are expanded.
 
 # Composite Graphs
+<img width="190" alt="image" src="https://github.com/user-attachments/assets/25b9bc4b-864f-4375-84e3-257791b59fe6">
 
 A composite graph is a graph containing nodes with composition relationships. It can be displayed as a graph, or a compound node. This menu provides operations allowing to switch from one visual representation to the other, showing or hiding edges for compound graphs. It is also possible to create a component for a given node, i.e. a child node with a composition relationship between the parent node and the child node.
 
@@ -131,28 +155,47 @@ Considering the selection, all the composition edges for which the composition s
 Considering the selection, all the composition edges for which the composition source node is the parent of the composition target node are hidden.
 
 # Graph manipulation
+<img width="150" alt="image" src="https://github.com/user-attachments/assets/c1ef766f-73ca-4332-aa36-aa7ddfcf9dc8">
 
 This menu gives access to operations concerning the ability or not to see, grab or change node positions for what is selected or what is not selected. It also allows removing graph elements, and eventually to restore what was removed during a working session.
+<img width="152" alt="image" src="https://github.com/user-attachments/assets/adfc72ce-5f80-4633-a272-c241865e9228">
 
 To grab consists in moving nodes using the mouse (click on a node and with mouse down, move the node with your mouse).
 
+<img width="177" alt="image" src="https://github.com/user-attachments/assets/cfdd3693-3eac-4ea3-a61a-399bce0910aa">
+
 Lock nodes can’t be graphs or move programmatically (so they are not affected by the automated layout).
+
+<img width="183" alt="image" src="https://github.com/user-attachments/assets/1562f86e-e4ff-4e51-860c-31b1c5522a36">
 
 Collapsed nodes or nodes without parent are prior to considering the positioning and compared to compound expanded nodes, so moving them will affect positioning of expanded parent nodes containing them.
 
 Restore and show all will concern all what was hidden or removed during the session, except removed compound nodes (menu Compound Graph>> Remove Selected compound).
 
+<img width="177" alt="image" src="https://github.com/user-attachments/assets/350bff8a-e021-40ed-9140-73798b2ffdf3">
+
 Remove actions are not undoable!
 
 # Parameters
+
+<img width="212" alt="image" src="https://github.com/user-attachments/assets/935f0862-4387-4435-99ef-cbd614605a55">
 
 It provides for parameterizing tooltips, Log, Visual Mode, Undo/Redo ...
 
 ## Log
 
+<img width="205" alt="image" src="https://github.com/user-attachments/assets/0a1aeb18-7d30-4e3d-98b1-bfbcd435993e">
+
 This menu allows to show or to clear logs of ArchiMateCG, which was created programmatically as Web navigators in enterprises may be subject to log deactivation. So this basic window, below the Properties pane, provides a solution for being able to inform the user that something went wrong. When launched, ArchiMateCG sends a welcome message on the log (cf. Figure 6 ). So log can be shown (Show log) and cleared (Clear log).
 
+<img width="1421" alt="image" src="https://github.com/user-attachments/assets/684c0eeb-31fa-4a8e-9547-c9fe8334d7e9">
+
+Note 1: This relies on log4j which comes with some issues due to deprecated features for Web browsers. So it will be replaced when possible.
+Note 2: One of the motivation of using such a feature is the existing restriction in some enterprises for accessing to browser logs for debugging the code.
+
 ## Tooltips
+
+<img width="201" alt="image" src="https://github.com/user-attachments/assets/3deccf7b-072e-4576-a258-2347cf4f00a7">
 
 This menus allows to activate or to deactivate tooltips on various interface objects. For the current version, only the palette is supported. User Interface and graph will follow.
 
@@ -162,10 +205,14 @@ When clicking no “Palette tooltips off”, only the name appears.
 
 ## Visual Element Display Mode
 
+<img width="178" alt="image" src="https://github.com/user-attachments/assets/5a3aa000-b847-493d-89fd-d112030d02ba">
+
 This menu allows to select between Edges and Nodes. When Edges (default), all ArchiMate relationships are defined as an edge, with the proper rendered symbol defined by ArchiMate. When Nodes is selected, the edge is hidden and a node is created with the relationship symbol, plus two edges from this not and linking the source and the target of the relationship. This alternative representation is not specified by ArchiMate. It aims at making more explicit the underlying data model and to show that an ArchiMate relationship, as well as an ArchiMateCG edge, is in fact a typed object which can have data properties, and referencing two nodes, one being the source and the other being the target. Such a mode is proposed in order to prepare a future functionality concerning the ability to create and visualize object properties, i.e. typed references between ArchiMate model elements or relationships. Displaying object properties as arcs from the property owner to the reference object will be possible when activating the “Nodes” visual relation display mode.
 
 
 ## Visual relation display mode
+
+<img width="182" alt="image" src="https://github.com/user-attachments/assets/2dae96e0-0a78-40ec-8daa-228e38d89138">
 
 This menu proposes “Nodes” visual mode or “Boxes” visual model. With “Nodes” mode, each node is associated an icon and a label displayed under the icon. With “Boxes” mode, each node is associated a box containing the label and the icon at the top left side of the box, as displayed on diagrams proposed by several modelling tools such as Archi. The “Boxes” mode is related to the export of a current graph as view, as the size of the boxes will be preserved for produced diagrams for Archi or ArchiCG.
 
@@ -177,26 +224,32 @@ We can imagine in future versions of ArchiMateCG to also include object properti
 
 ## Undo/Redo
 
+<img width="180" alt="image" src="https://github.com/user-attachments/assets/a9d8ca9d-9428-40a1-a584-3f84fa51f69e">
+
 This menu proposes to set ability to Undo/Redo to “On” or to “Off”. When “On”, it is possible to undo (Ctrl X) or redo (Ctrl Y) many (but not all) actions performed on the graph: moving, creating, deleting, hiding a graph element, changing a label (with Tag buttons), and rearranging a graph (collapse, expand). The menu also propose “Clear”, which consists in deleting the do/undo stack (so no more redo/undo done before clearing is available anymore).
 
 The functionality is particularly helpful if willing to correct a mistake when tagging or deleting nodes
 Let’s note that undo/redo for graph rearrangement is not working very well, and that creation of several nodes in one time (with Do button of the ArchiMateCGEditor tool) is split in several operations for the do/undo, and not in the single operation. So the functionality is subject to improvement and extension of the considered actions which are subject to do/undo.
 
-
 ## ArchiMate relationships rules
+
+<img width="179" alt="image" src="https://github.com/user-attachments/assets/a8a9026d-eb47-49e3-adfe-1b56dcc9b327">
 
 ArchiMate AllowedRelationship: clicking on this button creates when not existing and set the AllowedRelationship value to true or false. In addition, the color of allowed relationships is changed to green, the color of not allowed relationship is changed to red. Non ArchiMate relationships color is unchanged. This applies only to visible relationships.
 
 E.g. applying the checker to the initially loaded graph, we can see that some of the relationships it contains are not allowed by ArchiMate.
 
-
 ## URL Navigation
+
+<img width="181" alt="image" src="https://github.com/user-attachments/assets/74df09b4-5e32-4262-8a02-b7872ae525ba">
 
 This allows to change mode related to being able by double clicking on a node to open the URL contains in the property “url” of the node. If the property doesn’t exist, nothing happens.
 
 By default, it is not activated. Clicking on “Change mode” change the mode from “deactivated” to “activated” and from “activated” to “deactivated”. It is possible to change the name of the property containing the URL using the Navigation tool.
 
 # Tools
+
+<img width="125" alt="image" src="https://github.com/user-attachments/assets/8a4d00d3-de31-4819-9c9a-d75477396130">
 
 Tools is a feature supports a modular approach and extensibility for ArchiCG.
 
@@ -381,20 +434,28 @@ The button “Activate Navigation” is an alternative way to activate the navig
 The field “URL property” allows to change the name of the property used in order to find the URL which will be open by double clicking. Let’s click on >> in order to register the change.
 
 ## Timeline
-This is a tool proposed since version 1.0.20. It aims at exploring time aspect with Enterprise Architecture and ArchiMateCG.
+
+This tool aims at exploring time aspect with Enterprise Architecture and ArchiMateCG.
+
+<img width="310" alt="image" src="https://github.com/user-attachments/assets/3ab17f0f-817b-4dc1-8cd4-4c480594b506">
 
 This first alpha version proposes a pane with a selector for each time related properties: planned start and end data, and actual start and end data, with a proposed default and only proposed names “plan_start_date”, “plan_end_date”, “actual_start_date” and “actual_end_date”.
 When pushing “Apply” button, it creates the timeline with as content all the model elements which have these two values fulfilled. The format must be aaaa-mm-dd (aaaa for year, mm for month and dd for day). In order to display or to hide it, the “Show” button is to be used.
+
+<img width="773" alt="image" src="https://github.com/user-attachments/assets/5678daea-875c-4a21-9901-d900d23cd173">
 
 The timeline is the integration of the timeline of vis.js. When having the mouse over the timeline and rolling down or up, it changes the time scale. When clicking on the timeline having the click button down, it is possible to make the timescale moving back in the past of forward in the future.
 
 The size of the timeline feature is 25% of the height. When many elements, it is possible to make the timescale move up or down when overflow.
 
-New features will be added driven by value creation, relying on the visualisation component integrated so far and being a basis for capturing needs.
-
 The current version is alpha.
 
+New features will be added driven by value creation, relying on the visualisation component integrated so far and being a basis for capturing needs.
+
+
 ## Complexity
+
+<img width="514" alt="image" src="https://github.com/user-attachments/assets/60f06a45-731b-4f52-917f-63e32800e5ac">
 
 This tools aims at introducing a set of icons with a dedicated palette in order to illustrate the complexity of the current digital world and of the current products which are connected all along their lifecycle, being physically or virtually.
 
@@ -402,8 +463,24 @@ It allow to illustrate automotive industry, space industry, civilian aeronautic 
 
 The current version if alpha.
 
+Introduction of such a tool aims at studying the extension of Architectural Description Language for the description of complex digital emerging landscapes, both for semantic cartography and story telling.
+On the current version, a timeline is created indicating nested programs, projects and work packages, those available on the models which have the appropriate time properties indicated just before.
+
+We can interact with the proposed objects, and it should be possible to couple the graph elements and the timeline elements. It is also plan to study different coupling models providing relevant and innovative analysis capabilities to architects or analysts.
+
 ## PivotTable
+
+<img width="773" alt="image" src="https://github.com/user-attachments/assets/71fd55d3-2c17-463f-a292-f693745d3a49">
 
 PivotTable tool is about taking advantage of a javascript library dedicated to pivot table, for displaying matrixes or pivot table from the compound graph.
 
-The current version is alpha
+The current version is alpha.
+
+The potential usage for graph representation as matrix will be explored but also as way to perform some analytics relying on pivot table, similar to what worksheet office solutions provide.
+
+At this stage the associated toolbar associated is minimalistic.
+
+<img width="315" alt="image" src="https://github.com/user-attachments/assets/e83e3322-b450-4bb6-863f-d3e5cde166fe">
+
+The "Apply" button calculate a pivot table calculating the number of relationships between nodes, while the "Show" button is used to show on and show off the resulting pivot table, displayed below the graph.
+
