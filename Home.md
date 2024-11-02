@@ -14,6 +14,7 @@
 - [Colorizing a graph according to the values of a given data property](./color-map)
 - [Searching with graph analytics](./search-graph-analytics)
 - [Usage related to data aggregation and end to end processes](./end-to-end-processes)
+- [ArchiMateCG and Semantic Web Ontology](./ontology)
 
 
 
