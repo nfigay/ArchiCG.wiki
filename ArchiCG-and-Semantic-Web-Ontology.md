@@ -63,3 +63,42 @@ Several formalizations of ArchiMate in OWL have been produced over the time with
 
 * Usage taking advantage of inferencing (make some implicit links explicit based on rules and using reasoning, before to apply traversal of graphs for calculating weights, distances, etc. It implies that it should be possible to import OWL files containing ArchiMate constructs typed individuals in ArchiCG
 * Decorating a compound graph with object properties defined by ontologies…
+
+# Exploring time aspect with Enterprise Architecture and ArchiCG
+
+The question arises concerning how to deal with time when working with ArchiMate, as it is all about support continuous transformation of the enterprise, relying on a set of strategic roadmaps and derived portfolio of projects for their realizations. 
+
+The work-package ArchiMate modeling construct is the one allowing to capture elements which can be included in a planning, with start and end dates, planned or actual. 
+
+Then the “Plateau” ArchiMate modeling construct is about the construction of a persistent boundary per project, stating what the starting situation for the considered working landscape elements is, and what the targeted situation is. 
+
+Then some work can be elaborated having in mind what is expected and why. 
+
+Because the plateaus are defined within the whole enterprise landscape, it allows to identify all the stakeholders and all the required contributors to the success of the project, and the complete environment where each plateau stands, with interfaces and containments. 
+
+So information about roadmaps can also be reflected on timelines, which should encompasses all the related projects. Finally, we can capture time related information for any item composing the whole landscape of the enterprise, such as effectivity per date or applicability per date.
+
+In ArchiMateCG, timeline tool is about the exploration of what can be done coupling the dynamic and interactive compound graph realizing ab Architectural Description using the ArchiMate visual modeling language, and a dynamic interactive timeline feature where we can represent all the time related elements of the model, in a way it allows to create value by better visualizing and analyzing the temporal aspect of enterprise transformations.
+
+The questions which can be raised (visual mining) and analysis which can be performed (graph analytics) are various and numerous.
+The Timeline tool aims at exploring the potential of associating these features in order to create value for the architects, supporting the needs for their activities, but also any other stakeholders which can take benefits of exploring the landscape where they stand, taking into consideration its continuous evolution and transformation for synchronizing activities.
+
+# Future Features
+
+If only few imports and exports were made available so far, it is planned to continuously extend them, relying on state of the art innovations in terms of data exchange and aggregation and value creation.
+The current backlog contains:
+
+* Import of OWL for decorating the ArchiMateCG compound graphs or enriching them with inferrenced relations.
+* Export relying on Open Exchange Format for ArchiMate
+* Import/Export in XMI considering the ArchiMate representation over UML2/SysML defined with the Polyglot hypermodel for Interoperability
+* Import/Export for Vaticle considering the ArchiMate representation over hypergraph defined with the Polyglot hypermodel for Interoperability
+* Import of schemas for adding properties sets to the graph
+* Integration of object properties with alternative graph representation displaying typed links and not relationships.
+* Import of ontologies for enrichment of the graph element properties and specializations relying on legacy taxonomies.
+* Creating a visual mode allowing to display object properties as edges, while ArchiMate relationships will be represented as nodes with edges pointing source and target, and edge create from a node to its parent.
+* A new tool for visual group representations which are not implying partitioning
+* An animation tool for storytelling and demonstration scenarios
+* Dedicated algorithms for shortest path responding to Architect specific questions
+
+![image](https://github.com/user-attachments/assets/86ad461d-00dd-4a3d-b918-ac05a6b84c9e)
+
