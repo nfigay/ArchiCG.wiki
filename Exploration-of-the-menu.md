@@ -3,21 +3,21 @@
 <img width="109" alt="image" src="https://github.com/user-attachments/assets/b9b3ecba-8bd8-4d51-b4f7-698db290122d">
 
 
-Clicking on this menu display a short presentation of ArchiMateCG.
+Clicking on this menu display a short presentation of ArchiCG.
 
 <img width="798" alt="image" src="https://github.com/user-attachments/assets/3920c976-19fe-4e92-b365-58e4b66f68d5">
 
 
 # File
 
-This menu allows to load or save ArchiMateCG Compound graphs, to import or export graphs on various format or to save graphs as images.
+This menu allows to load or save ArchiCG Compound graphs, to import or export graphs on various format or to save graphs as images.
 
 <img width="118" alt="image" src="https://github.com/user-attachments/assets/914d8c3d-e306-4762-b085-4fff3c8d96a0">
 
 
 ##  Load
 
-This command opens a file selector, where you can open an ArchiMateCG file (extension .archicg).
+This command opens a file selector, where you can open an ArchiCG file (extension .archicg).
 
 When a valid file is selected, a popup asks for confirmation of replacing the current graph, or to merge it with the loaded one.
 
@@ -35,9 +35,9 @@ Import allows importing files with various provenances.
 
 ### jArchi
 
-These are files with the JSON format defined by Cytoscape for graph data, adapted for proposing ArchiMate/ArchiMateCG types for nodes or edges, and eventually object properties for compound and composite nodes. It corresponds to what is produced with a dedicated jArchi scripts to be used with Archi, for exporting various contents from it which are dedicated to ArchiMateCG. The content includes some data specific to Archi, such as folders, drawings, (name, value) properties without types and extensions.
+These are files with the JSON format defined by Cytoscape for graph data, adapted for proposing ArchiMate/ArchiCG types for nodes or edges, and eventually object properties for compound and composite nodes. It corresponds to what is produced with a dedicated jArchi scripts to be used with Archi, for exporting various contents from it which are dedicated to ArchiCG. The content includes some data specific to Archi, such as folders, drawings, (name, value) properties without types and extensions.
 
-Since version 1.0.13, most of the usual errors encountered when loading these files are captured and not blocking anymore. The list of encountered errors are displayed after the logging. When related to missing source or target node, a blank node is created, i.e. a node with type=”blank-node” and with the id indicated for the source or for the target. If importing a new file which will be added to the current graph, the blank node is changed with addition of the node data. Let’s note that trying to import a graph with already existing elements which are not “blank-nodes” in the current graph will let them unchanged.
+The list of encountered errors are displayed after the logging. When related to missing source or target node, a blank node is created, i.e. a node with type=”blank-node” and with the id indicated for the source or for the target. If importing a new file which will be added to the current graph, the blank node is changed with addition of the node data. Let’s note that trying to import a graph with already existing elements which are not “blank-nodes” in the current graph will let them unchanged.
 
 ### Open Format
 
@@ -51,11 +51,11 @@ Export to various format and exchange protocols.
 
 ### CSV
 
-Clicking on this menu allows to export the content of the current selection, as 3 zipped files, one for the nodes, one for the relations and one for the properties. Ids are used for links between these objects, those initially imported, or those created with ArchiMateCG (based on UUIDs).
+Clicking on this menu allows to export the content of the current selection, as 3 zipped files, one for the nodes, one for the relations and one for the properties. Ids are used for links between these objects, those initially imported, or those created with ArchiCG (based on UUIDs).
 
 ### OWL
 
-Clicking on this menu allows to export the content of the current selection as an OWL file with the JSON LD syntax. It indicated the import of an OWL file derived from the ArchiMate Language extended with ArchiMateCG concepts and eventually used specialization and data/object properties if willing to use them with reasoners. All properties not defined as properties in this file are included as annotations. More details on intended usage with Protégé are providing latter in a dedicated section.
+Clicking on this menu allows to export the content of the current selection as an OWL file with the JSON LD syntax. It indicated the import of an OWL file derived from the ArchiMate Language extended with ArchiCG concepts and eventually used specialization and data/object properties if willing to use them with reasoners. All properties not defined as properties in this file are included as annotations. More details on intended usage with Protégé are providing latter in a dedicated section.
 
 ## Save as Image
 
@@ -101,7 +101,7 @@ For given selected nodes a containing node is created which becomes the parent o
 
 ## Create nodes
 
-It allows you to launch node creation through a popping window and propose, unlike the “Create Node” button of the ArchiMateCG toolbar, entering some properties for the node creation and creating node, with the ability to reuse value of the properties of the created node for a next creation. The idea is to propose an alternative way for node creation when willing also to create properties.
+It allows you to launch node creation through a popping window and propose, unlike the “Create Node” button of the ArchiCG toolbar, entering some properties for the node creation and creating node, with the ability to reuse value of the properties of the created node for a next creation. The idea is to propose an alternative way for node creation when willing also to create properties.
 
 The nodes are created all to the same fixed position, and it is needed to relaunch a layout after the creation of the nodes for having them positioned accurately.
 
@@ -186,7 +186,7 @@ It provides for parameterizing tooltips, Log, Visual Mode, Undo/Redo ...
 
 <img width="205" alt="image" src="https://github.com/user-attachments/assets/0a1aeb18-7d30-4e3d-98b1-bfbcd435993e">
 
-This menu allows to show or to clear logs of ArchiMateCG, which was created programmatically as Web navigators in enterprises may be subject to log deactivation. So this basic window, below the Properties pane, provides a solution for being able to inform the user that something went wrong. When launched, ArchiMateCG sends a welcome message on the log (cf. Figure 6 ). So log can be shown (Show log) and cleared (Clear log).
+This menu allows to show or to clear logs of ArchiCG, which was created programmatically as Web navigators in enterprises may be subject to log deactivation. So this basic window, below the Properties pane, provides a solution for being able to inform the user that something went wrong. When launched, ArchiCG sends a welcome message on the log (cf. Figure 6 ). So log can be shown (Show log) and cleared (Clear log).
 
 <img width="1421" alt="image" src="https://github.com/user-attachments/assets/684c0eeb-31fa-4a8e-9547-c9fe8334d7e9">
 
@@ -207,7 +207,7 @@ When clicking no “Palette tooltips off”, only the name appears.
 
 <img width="178" alt="image" src="https://github.com/user-attachments/assets/5a3aa000-b847-493d-89fd-d112030d02ba">
 
-This menu allows to select between Edges and Nodes. When Edges (default), all ArchiMate relationships are defined as an edge, with the proper rendered symbol defined by ArchiMate. When Nodes is selected, the edge is hidden and a node is created with the relationship symbol, plus two edges from this not and linking the source and the target of the relationship. This alternative representation is not specified by ArchiMate. It aims at making more explicit the underlying data model and to show that an ArchiMate relationship, as well as an ArchiMateCG edge, is in fact a typed object which can have data properties, and referencing two nodes, one being the source and the other being the target. Such a mode is proposed in order to prepare a future functionality concerning the ability to create and visualize object properties, i.e. typed references between ArchiMate model elements or relationships. Displaying object properties as arcs from the property owner to the reference object will be possible when activating the “Nodes” visual relation display mode.
+This menu allows to select between Edges and Nodes. When Edges (default), all ArchiMate relationships are defined as an edge, with the proper rendered symbol defined by ArchiMate. When Nodes is selected, the edge is hidden and a node is created with the relationship symbol, plus two edges from this not and linking the source and the target of the relationship. This alternative representation is not specified by ArchiMate. It aims at making more explicit the underlying data model and to show that an ArchiMate relationship, as well as an ArchiCG edge, is in fact a typed object which can have data properties, and referencing two nodes, one being the source and the other being the target. Such a mode is proposed in order to prepare a future functionality concerning the ability to create and visualize object properties, i.e. typed references between ArchiMate model elements or relationships. Displaying object properties as arcs from the property owner to the reference object will be possible when activating the “Nodes” visual relation display mode.
 
 
 ## Visual relation display mode
@@ -216,11 +216,11 @@ This menu allows to select between Edges and Nodes. When Edges (default), all Ar
 
 This menu proposes “Nodes” visual mode or “Boxes” visual model. With “Nodes” mode, each node is associated an icon and a label displayed under the icon. With “Boxes” mode, each node is associated a box containing the label and the icon at the top left side of the box, as displayed on diagrams proposed by several modelling tools such as Archi. The “Boxes” mode is related to the export of a current graph as view, as the size of the boxes will be preserved for produced diagrams for Archi or ArchiCG.
 
-At this stage, an issue exists when words in the label or when the label are too long. Then the label is going out of the box. This is due to the currently considered features of the used libraries. Usually, a label should not be too long for readability. Consequently, solving the issue is not currently considered as a priority. Also, addressing it automatically for each model element could be quite resource consuming at it should be addressed each time rendering a node. Let’s note that when exporting the view as diagram, the label remains usually in the box for ArchiMateCG, and in Enterprise Architect.
+At this stage, an issue exists when words in the label or when the label are too long. Then the label is going out of the box. This is due to the currently considered features of the used libraries. Usually, a label should not be too long for readability. Consequently, solving the issue is not currently considered as a priority. Also, addressing it automatically for each model element could be quite resource consuming at it should be addressed each time rendering a node. Let’s note that when exporting the view as diagram, the label remains usually in the box for ArchiCG, and in Enterprise Architect.
 
 Visual Edge Display Mode: this mode allows to represent relationships as edges or as nodes (with two edges, “from” and “to”). Representing relationships as nodes is a way to highlight that a relationships is in fact an object with an identifier and properties, just as the model elements, and with two object properties, source and target.
 
-We can imagine in future versions of ArchiMateCG to also include object properties and to visualize them, just as “source” and “target”, or to include not only binary relationships, but also n-aries relationships with edges from the relationship to the other model elements with indication of their roles in the relationship.
+We can imagine in future versions of ArchiCG to also include object properties and to visualize them, just as “source” and “target”, or to include not only binary relationships, but also n-aries relationships with edges from the relationship to the other model elements with indication of their roles in the relationship.
 
 ## Undo/Redo
 
@@ -229,7 +229,7 @@ We can imagine in future versions of ArchiMateCG to also include object properti
 This menu proposes to set ability to Undo/Redo to “On” or to “Off”. When “On”, it is possible to undo (Ctrl X) or redo (Ctrl Y) many (but not all) actions performed on the graph: moving, creating, deleting, hiding a graph element, changing a label (with Tag buttons), and rearranging a graph (collapse, expand). The menu also propose “Clear”, which consists in deleting the do/undo stack (so no more redo/undo done before clearing is available anymore).
 
 The functionality is particularly helpful if willing to correct a mistake when tagging or deleting nodes
-Let’s note that undo/redo for graph rearrangement is not working very well, and that creation of several nodes in one time (with Do button of the ArchiMateCGEditor tool) is split in several operations for the do/undo, and not in the single operation. So the functionality is subject to improvement and extension of the considered actions which are subject to do/undo.
+Let’s note that undo/redo for graph rearrangement is not working very well, and that creation of several nodes in one time (with Do button of the ArchiCGEditor tool) is split in several operations for the do/undo, and not in the single operation. So the functionality is subject to improvement and extension of the considered actions which are subject to do/undo.
 
 ## ArchiMate relationships rules
 
@@ -273,7 +273,7 @@ The label is constituted of the type name, followed with “-“and with a strin
 
 For each iteration, the number is start+step*currentIteration, prefixed with as many “0” as needed for reaching length.
 
-E.g. with start =1, step=2, length=3, number of iterations=3 and Node Type =”grouping”, 3 nodes will be created having for type “grouping” and with labels “groupin-001”, “grouping-003” and “grouping-005”. This functionality is useful when willing to create several nodes from ArchiMateCG, completing a legacy graph or creating it from scratch.
+E.g. with start =1, step=2, length=3, number of iterations=3 and Node Type =”grouping”, 3 nodes will be created having for type “grouping” and with labels “groupin-001”, “grouping-003” and “grouping-005”. This functionality is useful when willing to create several nodes from ArchiCG, completing a legacy graph or creating it from scratch.
 
 Note: other ways to quickly generate a graph including both nodes and edges are under study, being from legacy data (e.g. using CVS data) or from graph generators (e.g. for data generator for testing).
 “Randomize” button allows to indicate if collapse or expand actions are to rearrange randomly the graph when performing changes on the graph or not.
@@ -294,7 +294,7 @@ This is a search toolbar, based on graph specific algorithm, allowing to search 
 
 ## ACGDegrees
 
-This is a tool allowing to calculate the degrees (as defined by graph theory) of a node or of a set of nodes. This also shows the built in functionalities that Cytoscape.js provides to ArchiMateCG. Degrees calculation is a feature which can be used for more sophisticated analysis.
+This is a tool allowing to calculate the degrees (as defined by graph theory) of a node or of a set of nodes. This also shows the built in functionalities that Cytoscape.js provides to ArchiCG. Degrees calculation is a feature which can be used for more sophisticated analysis.
 The toolbar allows to calculate degrees for:
 * A single node. It provides degree, in degree out degree, including (IL) or not loops.
 Let’s select a node and click on << Calculate from selected node.
@@ -312,7 +312,7 @@ In the following figure, you can see the button for choosing the colour to be ap
 ## GraphAsMatrix
 In graph theory and computer science, an adjacency matrix is a square matrix used to represent a finite graph. The elements of the matrix indicate whether pairs of vertices are adjacent or not in the graph. This is an alternative way to visualize a graph, preventing the “hairball” views, i.e. too many arcs on a graph making it difficult to visualize a graph. It not accurate for identifying paths between nodes, a matrix makes it easier to make visible other kinds of complex information, in particular when coupled with advanced interactive dynamic visualization.
 
-The proposed tool here replaces the Adjacency Matrix tool proposed in previous version, as a complete rethinking and new development. The rational and approach are explained in the chapter “The Matrixes in ArchiMateCG”.
+The proposed tool here replaces the Adjacency Matrix tool proposed in previous version, as a complete rethinking and new development. The rational and approach are explained in the chapter “The Matrixes in ArchiCG”.
 This is an alpha tool aiming at exploring how to make an accurate usage of such technics for supporting enterprise architects (and other stakeholders) activities.
 
 When selecting it, the dedicated toolbar appears on the left pan, allowing to select the order which be used for the elements of the scales (mainly name at this stage). After selecting elements on the graph, it is then possible to click on the “Apply” button. A matrix will then be displayed on the central pan, replacing the graph. Clicking “Switch” allows to switch between graph and matrix representations.
@@ -362,14 +362,13 @@ Planned extensions
 * More properties considered for values calculation or display at the intersection of the lines and columns.
 * Parameterizing from the toolbar or from the palette which types of elements are in the matrix
 * Integration of legends, which should be Property Coloring Tool similar…
-This tool is alpha.
 
 ## Fcose
 
-Fcose is the main ArchiMateCG used layout among those proposed for Cytoscape.js.
+Fcose is the main ArchiCG used layout among those proposed for Cytoscape.js.
 
 “fCoSE (pron. "f-cosay", fast Compound Spring Embedder), is a faster version of our earlier compound spring embedder algorithm named CoSE, implemented as a Cytoscape.js extension by i-Vis Lab in Bilkent University… fCoSE layout algorithm combines the speed of spectral layout with the aesthetics of force-directed layout. fCoSE runs up to 2 times as fast as CoSE while achieving similar aesthetics.” (fCose GitHub project)
-This Cytoscape.js layout extension comes with many options, which are not always easy to understand when willing to parameter it properly for usage with ArchiMateCG, despite some online demonstrators. Default options are:
+This Cytoscape.js layout extension comes with many options, which are not always easy to understand when willing to parameter it properly for usage with ArchiCG, despite some online demonstrators. Default options are:
 * Qu* ality: "default"- Use random node positions at beginning of layout if this is set to false, then quality option must be "proof". Possible values are 1)'draft' which only applies spectral layout 2)'default' which improves the quality with incremental layout (fast cooling rate) 3) 'proof' which improves the quality with incremental layout (slow cooling rate)
 * Randomize: true - Whether or not to animate the layout
 * Animate: true - Duration of animation in ms, if enabled animationDuration: 1000
@@ -407,14 +406,14 @@ This Cytoscape.js layout extension comes with many options, which are not always
 * relativePlacementConstraint: undefined - // Place two nodes relatively in vertical/horizontal direction
 * [{top: 'n1', bottom: 'n2', gap: 100}, {left: 'n3', right: 'n4', gap: 75}, {...}]
 
-Note: fixed node constraints are widely used for producing ArchiMateCG animations.
+Note: fixed node constraints are widely used for producing ArchiCG animations.
 
 The goal of this tool is to be able to modify and to apply Fcose parameters, in order to experiment the effect. It is targeted to be able to save and to load the defined options in order the users to parameter Fcose layout as they wish, without having to program. It will also be possible sharing the parameterization files between users.
 
 Note: as this time, “Import” and “Export” are not yet implemented, it will in a future version.
 All the parameters are those provided in the options which can be defined for Fcose. The initial value are the default values for these parameters.
 
-When modified, it is possible them to “save” them: they will replace the current parameters for Fcose for the current running ArchiMateCG session (i.e. till it will be closed or reloaded with the Web navigator).
+When modified, it is possible them to “save” them: they will replace the current parameters for Fcose for the current running ArchiCG session (i.e. till it will be closed or reloaded with the Web navigator).
 
 The initial default values can be restored using the button “Restore default”.
 
@@ -435,7 +434,7 @@ The field “URL property” allows to change the name of the property used in o
 
 ## Timeline
 
-This tool aims at exploring time aspect with Enterprise Architecture and ArchiMateCG.
+This tool aims at exploring time aspect with Enterprise Architecture and ArchiCG.
 
 <img width="310" alt="image" src="https://github.com/user-attachments/assets/3ab17f0f-817b-4dc1-8cd4-4c480594b506">
 
@@ -451,7 +450,6 @@ The size of the timeline feature is 25% of the height. When many elements, it is
 The current version is alpha.
 
 New features will be added driven by value creation, relying on the visualisation component integrated so far and being a basis for capturing needs.
-
 
 ## Complexity
 
