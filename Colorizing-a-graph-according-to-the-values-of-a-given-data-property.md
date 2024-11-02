@@ -1,3 +1,4 @@
+# Introduction
 After selecting Tools>ColoredMap, a new toolbar is proposed on the left pan. It allows to enter the name of a node property, and then, to click on.
 
 <img width="1132" alt="image" src="https://github.com/user-attachments/assets/5c90a181-d685-4692-9b65-6db15aaa6d26">
