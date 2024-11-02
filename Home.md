@@ -16,7 +16,7 @@
 - [Usage related to data aggregation and end to end processes](./end-to-end-processes)
 - [ArchiMateCG and Semantic Web Ontology](./ontology)
 - [Advanced visualisation: present and future](./advanced-visualization)
-- [Animations for storytelling and demonstration scenarios](./animation-storytelling)
+- [Animations for storytelling and demonstration scenarios](./Animations-for-storytelling-and demonstration-scenarios)
 
 
 
