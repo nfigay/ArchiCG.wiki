@@ -15,6 +15,7 @@
 - [Searching with graph analytics](./search-graph-analytics)
 - [Usage related to data aggregation and end to end processes](./end-to-end-processes)
 - [ArchiMateCG and Semantic Web Ontology](./ontology)
+- [Advanced visualisation: present and future](./advanced-visualization)
 
 
 
