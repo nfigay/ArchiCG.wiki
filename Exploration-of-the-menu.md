@@ -19,9 +19,15 @@ This menu allows to load or save ArchiCG Compound graphs, to import or export gr
 
 This command opens a file selector, where you can open an ArchiCG file (extension .archicg).
 
+<img width="742" alt="image" src="https://github.com/user-attachments/assets/8d3657f1-0772-4d50-bd3f-87d3c784be66">
+
 When a valid file is selected, a popup asks for confirmation of replacing the current graph, or to merge it with the loaded one.
 
+<img width="398" alt="image" src="https://github.com/user-attachments/assets/b55472e1-8b0d-439b-8dc0-04b7bfcae8c0">
+
 While opened, the graph is displayed.
+
+<img width="752" alt="image" src="https://github.com/user-attachments/assets/7326f2fc-5643-412c-9061-fe0bc200b6b6">
 
 ##  Save
 
@@ -102,6 +108,8 @@ For given selected nodes a containing node is created which becomes the parent o
 ## Create nodes
 
 It allows you to launch node creation through a popping window and propose, unlike the “Create Node” button of the ArchiCG toolbar, entering some properties for the node creation and creating node, with the ability to reuse value of the properties of the created node for a next creation. The idea is to propose an alternative way for node creation when willing also to create properties.
+
+<img width="711" alt="image" src="https://github.com/user-attachments/assets/ba63b2f6-c912-428b-8126-dd5ce3a2532c">
 
 The nodes are created all to the same fixed position, and it is needed to relaunch a layout after the creation of the nodes for having them positioned accurately.
 
@@ -201,13 +209,25 @@ This menus allows to activate or to deactivate tooltips on various interface obj
 
 When clicking on “Palette tooltips on”, the definition of the concept represented by an icon is shown when mouse is over the icon, and hidden when mouse is not over anymore. The provided definition is the one given by ArchiMate specifications when it is an ArchiMate language concept.
 
+<img width="568" alt="image" src="https://github.com/user-attachments/assets/c3728a90-01fe-40b5-beb9-7e7c213327f6">
+
 When clicking no “Palette tooltips off”, only the name appears.
+
+<img width="176" alt="image" src="https://github.com/user-attachments/assets/7ece8b7f-1a9f-4120-81c0-35c55490d224">
 
 ## Visual Element Display Mode
 
 <img width="178" alt="image" src="https://github.com/user-attachments/assets/5a3aa000-b847-493d-89fd-d112030d02ba">
 
-This menu allows to select between Edges and Nodes. When Edges (default), all ArchiMate relationships are defined as an edge, with the proper rendered symbol defined by ArchiMate. When Nodes is selected, the edge is hidden and a node is created with the relationship symbol, plus two edges from this not and linking the source and the target of the relationship. This alternative representation is not specified by ArchiMate. It aims at making more explicit the underlying data model and to show that an ArchiMate relationship, as well as an ArchiCG edge, is in fact a typed object which can have data properties, and referencing two nodes, one being the source and the other being the target. Such a mode is proposed in order to prepare a future functionality concerning the ability to create and visualize object properties, i.e. typed references between ArchiMate model elements or relationships. Displaying object properties as arcs from the property owner to the reference object will be possible when activating the “Nodes” visual relation display mode.
+This menu allows to select between Edges and Nodes. When Edges (default), all ArchiMate relationships are defined as an edge, with the proper rendered symbol defined by ArchiMate. 
+
+<img width="730" alt="image" src="https://github.com/user-attachments/assets/f54d7c43-9aa4-434b-98d1-a32e3d0a7b71">
+<img width="627" alt="image" src="https://github.com/user-attachments/assets/3ff88b59-0024-4ed1-877c-750fb861bc13">
+
+
+When Nodes is selected, the edge is hidden and a node is created with the relationship symbol, plus two edges from this not and linking the source and the target of the relationship. This alternative representation is not specified by ArchiMate. It aims at making more explicit the underlying data model and to show that an ArchiMate relationship, as well as an ArchiCG edge, is in fact a typed object which can have data properties, and referencing two nodes, one being the source and the other being the target. Such a mode is proposed in order to prepare a future functionality concerning the ability to create and visualize object properties, i.e. typed references between ArchiMate model elements or relationships. Displaying object properties as arcs from the property owner to the reference object will be possible when activating the “Nodes” visual relation display mode.
+
+Note: this functionality is available at this stage for experimentation and not yet that mature. It aims at showing what is "under the hood", i.e. the fact that relationships are data objects, unlike object properties supported by data schemas or RDF/OWL. In a near future, this functionality should be removed, while supporting display of object properties, binary relationships and n-ary relationships will be supported.
 
 
 ## Visual relation display mode
@@ -259,13 +279,15 @@ It comes with a specific toolbar which appears on the Left Panel and provides ac
 
 The ArchiCGEditor default tool panel provides access to many command allowing to quickly manipulate the graph, being for filtering or for edition, as reflected in the next figure.
 
-The “Create Node” button creates a new node with Label and Node Type as defined in the panel. 
+<img width="313" alt="image" src="https://github.com/user-attachments/assets/8a7af3f7-c2b9-454b-96e7-437b00fdc87d">
+
+The **“Create Node” button** creates a new node with Label and Node Type as defined in the panel. 
 
 If no graph node selected or if several nodes are selected, the new created node is a top node. 
 
 If one node is selected, the created node is a contained node of the selected node.
 
-With the “Do” button, several nodes are created with the Node type indicated on the tool pan. 
+**With the “Do” button**, several nodes are created with the Node type indicated on the tool pan. 
 
 The number of created nodes correspond to “Number of iterations”.
 
@@ -278,19 +300,23 @@ E.g. with start =1, step=2, length=3, number of iterations=3 and Node Type =”g
 Note: other ways to quickly generate a graph including both nodes and edges are under study, being from legacy data (e.g. using CVS data) or from graph generators (e.g. for data generator for testing).
 “Randomize” button allows to indicate if collapse or expand actions are to rearrange randomly the graph when performing changes on the graph or not.
 
-Hide and Delete can be performed on what is selected, on what is unselected or on the whole (visible) graph (same commands than then on the menu “graph manipulation”).
+**Hide and Delete **can be performed on what is selected, on what is unselected or on the whole (visible) graph (same commands than then on the menu “graph manipulation”).
 
-Label, Node type and Edge type are fields linked to global variables, which are used by Tag buttons (applied on current selection) and “Create Nodes”.
+**Label, Node type and Edge type **are fields linked to global variables, which are used by Tag buttons (applied on current selection) and “Create Nodes”.
 
 Property Type and Property Value fields can be used together for creating a property with the indicated type and value on the selected nodes, or to remove a given property on the selected, unselected of all nodes having the same property name than the one indicated on the field “Property Type”. (This operation is currently no subject to Undo/Redo).
 
-The “Filter Expression” field allows to give an expression that will be used for selecting graph elements corresponding to this expression when clicking the associated “Select” button. The used language is the one coming Cytoscape.js, and is reflected on the section “Filtering with filter expression”
+The **“Filter Expression” field ** allows to give an expression that will be used for selecting graph elements corresponding to this expression when clicking the associated “Select” button. The used language is the one coming Cytoscape.js, and is reflected on the section “Filtering with filter expression”.
 
-New extensions have been added which are described in the next pages.
+The syntax of expressions is the one given by cytoscape.js. So let's refer to cytoscape.js (an hyperling is provided on the button of the toolbar) in order to see how to express the filters.
+
+Note: it is planned to assess introduction of other ways to filter, relying on graph query languages. If possible, it will be based on the emerging ISO standardized GQL. However, the idea is to wait for some on the shelves javascript components dealing with such languages in order to easily integrate them without too much development work.
 
 ## ACGTraversal
 
-This is a search toolbar, based on graph specific algorithm, allowing to search and select neighbourhood and shortest path (cf. “Searching with graph analytics” for detailed usage description).
+<img width="377" alt="image" src="https://github.com/user-attachments/assets/f90bc2f0-96a5-4dd9-b1d4-37f684b9ac45">
+
+This is a search toolbar, based on graph specific algorithms, allowing to search and select neighbourhood and shortest path (cf. “Searching with graph analytics” for detailed usage description).
 
 ## ACGDegrees
 
@@ -305,14 +331,21 @@ Let’s select a node and click on << Calculate from selected node.
 Cf. Colorizing a graph according to the values of a given data property.
 
 ## Coloring
-This tool provides a very simple feature: ability to choose a colour to be applied to the background of the selected nodes.
+This tool provides a very simple feature: ability to choose a color to be applied to the background of the selected nodes.
+
+<img width="913" alt="image" src="https://github.com/user-attachments/assets/451f159b-82f0-43df-94de-73a2c65c78ae">
+
+<img width="905" alt="image" src="https://github.com/user-attachments/assets/a9b763b0-4cc9-45ff-b147-c104c0acfe3b">
+
 It is planned to extend it in order to provide more features for changing the colours of graph elements, driven by the value it brings.
 In the following figure, you can see the button for choosing the colour to be applied to a selection. Or this, click on the button for “Color for selected”, and it will make a colour chooser appear. Then select elements of the graph and click on the Tag button. It will change the background colour of expanded compound nodes.
 
 ## GraphAsMatrix
 In graph theory and computer science, an adjacency matrix is a square matrix used to represent a finite graph. The elements of the matrix indicate whether pairs of vertices are adjacent or not in the graph. This is an alternative way to visualize a graph, preventing the “hairball” views, i.e. too many arcs on a graph making it difficult to visualize a graph. It not accurate for identifying paths between nodes, a matrix makes it easier to make visible other kinds of complex information, in particular when coupled with advanced interactive dynamic visualization.
 
-The proposed tool here replaces the Adjacency Matrix tool proposed in previous version, as a complete rethinking and new development. The rational and approach are explained in the chapter “The Matrixes in ArchiCG”.
+<img width="932" alt="image" src="https://github.com/user-attachments/assets/eb5e6eb8-4a8a-4000-9de2-d3771d6acf7f">
+
+The rational and approach are explained in the chapter “The Matrixes in ArchiCG”.
 This is an alpha tool aiming at exploring how to make an accurate usage of such technics for supporting enterprise architects (and other stakeholders) activities.
 
 When selecting it, the dedicated toolbar appears on the left pan, allowing to select the order which be used for the elements of the scales (mainly name at this stage). After selecting elements on the graph, it is then possible to click on the “Apply” button. A matrix will then be displayed on the central pan, replacing the graph. Clicking “Switch” allows to switch between graph and matrix representations.
@@ -366,6 +399,8 @@ Planned extensions
 ## Fcose
 
 Fcose is the main ArchiCG used layout among those proposed for Cytoscape.js.
+
+<img width="998" alt="image" src="https://github.com/user-attachments/assets/b27b8721-84e1-49b0-a18a-198ac762788a">
 
 “fCoSE (pron. "f-cosay", fast Compound Spring Embedder), is a faster version of our earlier compound spring embedder algorithm named CoSE, implemented as a Cytoscape.js extension by i-Vis Lab in Bilkent University… fCoSE layout algorithm combines the speed of spectral layout with the aesthetics of force-directed layout. fCoSE runs up to 2 times as fast as CoSE while achieving similar aesthetics.” (fCose GitHub project)
 This Cytoscape.js layout extension comes with many options, which are not always easy to understand when willing to parameter it properly for usage with ArchiCG, despite some online demonstrators. Default options are:
@@ -426,9 +461,11 @@ This tool is more a utility for helping assessing and parameterizing the layout 
 
 This tools aims at activating URL navigation and at indicating which property of nodes or edges is to be used for navigation.
 
+<img width="345" alt="image" src="https://github.com/user-attachments/assets/f055cd7f-53b8-4e13-be00-ff6fcba9bc12">
+
 By default, the navigation is not activated. This is due in particular to the potential security constraints making navigation to external resources forbidden. It can be activated (and deactivated) using the top menu Parameters>>URL Navigation.
 
-The button “Activate Navigation” is an alternative way to activate the navigation.
+The button “Activate Navigation” is an alternative way to activate the navigation, the other being the parameters>>URL menu.
 
 The field “URL property” allows to change the name of the property used in order to find the URL which will be open by double clicking. Let’s click on >> in order to register the change.
 
