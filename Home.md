@@ -27,6 +27,7 @@ ArchiCG is aiming at supporting the development of innovative features and appro
 - [Animations for storytelling and demonstration scenarios](./animations-for-storytelling-and-demonstration-scenarios)
 - [Visual group representations which are not implying partitioning](./visual-group-representations-which-are-not-implying-partitioning)
 - [Quantitative analysis of enterprise architecture: present and future](./Quantitative-analysis-of-enterprise-architecture:-present-and-future)
+- [Cartography](./cartography)
 
 
 
