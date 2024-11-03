@@ -29,6 +29,7 @@ ArchiCG is aiming at supporting the development of innovative features and appro
 - [Quantitative analysis of enterprise architecture: present and future](./Quantitative-analysis-of-enterprise-architecture:-present-and-future)
 - [Cartography](./cartography)
 - [IDentity cards](./identity-cards)
+- [Visual polyglot model element](./Visual-polyglot-model-element)
 
 
 
