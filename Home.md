@@ -17,6 +17,7 @@
 - [ArchiMateCG and Semantic Web Ontology](./ontology)
 - [Advanced visualisation: present and future](./advanced-visualization)
 - [Animations for storytelling and demonstration scenarios](./animations-for-storytelling-and-demonstration-scenarios)
+- [Visual group representations which are not implying partitioning](./visual)
 
 
 
