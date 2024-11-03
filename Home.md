@@ -11,7 +11,7 @@
 ## Chapter 3: Advanced Topics
 - [Usage for architects dealing with architectural representation using ArchiMate language](./Usage-for-architects-dealing-with-Architectural-representation-in-ArchiMate)
 - [Usage based on graph and network theories](./usage-based-on-graph-and-network-theories)
-- [Colorizing a graph according to the values of a given data property](./color-map)
+- [Colorizing a graph according to the values of a given data property](./colorizing-a-graph-according-to-the-values-of-a-given-data-property)
 - [Searching with graph analytics](./search-graph-analytics)
 - [Usage related to data aggregation and end to end processes](./end-to-end-processes)
 - [ArchiMateCG and Semantic Web Ontology](./ontology)
