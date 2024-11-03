@@ -10,6 +10,8 @@
 
 ## Chapter 3: Advanced Topics
 
+ArchiCG is aiming at supporting the development of innovative features and approaches for descriptive architecture, relying on graph theory, compound graphs, semantic cartography... While some of these topics come with some implementation which can already be experimented, some are topic for future implementations.
+
 ### With some implementation
 - [Usage for architects dealing with architectural representation using ArchiMate language](./Usage-for-architects-dealing-with-Architectural-representation-in-ArchiMate)
 - [Usage based on graph and network theories](./usage-based-on-graph-and-network-theories)
