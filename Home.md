@@ -31,7 +31,8 @@ ArchiCG is aiming at supporting the development of innovative features and appro
 - [IDentity cards](./identity-cards)
 - [Visual polyglot model element](./Visual-polyglot-model-element)
 
-
+# For researchers
+- [Some open questions in terms of research](./Some-open-questions-in-terms-of-research)
 
 
 
