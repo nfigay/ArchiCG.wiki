@@ -28,7 +28,7 @@ ArchiCG is aiming at supporting the development of innovative features and appro
 - [Visual group representations which are not implying partitioning](./visual-group-representations-which-are-not-implying-partitioning)
 - [Quantitative analysis of enterprise architecture: present and future](./Quantitative-analysis-of-enterprise-architecture:-present-and-future)
 - [Cartography](./cartography)
-- [IDentity cards](.identity-cards)
+- [IDentity cards](.identity-card)
 
 
 
