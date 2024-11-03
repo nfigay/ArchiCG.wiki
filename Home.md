@@ -19,7 +19,7 @@
 - [Advanced visualisation: present and future](./advanced-visualization)
 - [Animations for storytelling and demonstration scenarios](./animations-for-storytelling-and-demonstration-scenarios)
 - [Visual group representations which are not implying partitioning](./visual-group-representations-which-are-not-implying-partitioning)
-- [Quantitative analysis of enterprise architecture: present and future](./quantitative)
+- [Quantitative analysis of enterprise architecture: present and future](./Quantitative-analysis-of-enterprise-architecture:-present-and-future)
 
 
 
