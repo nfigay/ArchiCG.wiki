@@ -9,12 +9,18 @@
 - [Exploration of the menu](./Exploration-of-the-menu)
 
 ## Chapter 3: Advanced Topics
+
+### With some implementation
 - [Usage for architects dealing with architectural representation using ArchiMate language](./Usage-for-architects-dealing-with-Architectural-representation-in-ArchiMate)
 - [Usage based on graph and network theories](./usage-based-on-graph-and-network-theories)
 - [Colorizing a graph according to the values of a given data property](./colorizing-a-graph-according-to-the-values-of-a-given-data-property)
 - [Searching with graph analytics](./searching-with-graph-analytics)
 - [Usage related to data aggregation and end to end processes](./usage-related-to-data-aggregation-and-end-to-end-processes)
 - [ArchiCG and Semantic Web Ontology](./archicg-and-semantic-web-ontology)
+
+
+### For future implementations
+
 - [Advanced visualisation: present and future](./advanced-visualization:-present-and-future)
 - [Animations for storytelling and demonstration scenarios](./animations-for-storytelling-and-demonstration-scenarios)
 - [Visual group representations which are not implying partitioning](./visual-group-representations-which-are-not-implying-partitioning)
