@@ -14,7 +14,7 @@
 - [Colorizing a graph according to the values of a given data property](./colorizing-a-graph-according-to-the-values-of-a-given-data-property)
 - [Searching with graph analytics](./searching-with-graph-analytics)
 - [Usage related to data aggregation and end to end processes](./usage-related-to-data-aggregation-and-end-to-end-processes)
-- [ArchiCG and Semantic Web Ontology](./archimatecg-and-semantic-web-ontology)
+- [ArchiCG and Semantic Web Ontology](./archicg-and-semantic-web-ontology)
 - [Quantitative analysis of enterprise architecture: present and future](./quantitative)
 - [Advanced visualisation: present and future](./advanced-visualization)
 - [Animations for storytelling and demonstration scenarios](./animations-for-storytelling-and-demonstration-scenarios)
