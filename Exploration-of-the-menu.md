@@ -492,18 +492,19 @@ New features will be added driven by value creation, relying on the visualisatio
 
 ## Complexity
 
-<img width="514" alt="image" src="https://github.com/user-attachments/assets/60f06a45-731b-4f52-917f-63e32800e5ac">
+<img width="1418" alt="image" src="https://github.com/user-attachments/assets/6a2b0548-dbba-434f-800e-689a3458062b">
 
 This tools aims at introducing a set of icons with a dedicated palette in order to illustrate the complexity of the current digital world and of the current products which are connected all along their lifecycle, being physically or virtually.
 
 It allow to illustrate automotive industry, space industry, civilian aeronautic industry, town surveillance ... but also the main software product and industrial approach related to product data.
 
-The current version if alpha.
+This can support story telling, by manipulating the graph. In the future, it will be completed by ability to defined animations which can be played or by ways to associate playable story telling.
 
-Introduction of such a tool aims at studying the extension of Architectural Description Language for the description of complex digital emerging landscapes, both for semantic cartography and story telling.
-On the current version, a timeline is created indicating nested programs, projects and work packages, those available on the models which have the appropriate time properties indicated just before.
+<img width="315" alt="image" src="https://github.com/user-attachments/assets/e83e3322-b450-4bb6-863f-d3e5cde166fe">
 
-We can interact with the proposed objects, and it should be possible to couple the graph elements and the timeline elements. It is also plan to study different coupling models providing relevant and innovative analysis capabilities to architects or analysts.
+
+<img width="854" alt="image" src="https://github.com/user-attachments/assets/b82f30c3-4bb5-489b-ac3a-68450026529e">
+
 
 ## PivotTable
 
@@ -517,7 +518,7 @@ The potential usage for graph representation as matrix will be explored but also
 
 At this stage the associated toolbar associated is minimalistic.
 
-<img width="315" alt="image" src="https://github.com/user-attachments/assets/e83e3322-b450-4bb6-863f-d3e5cde166fe">
+
 
 The "Apply" button calculate a pivot table calculating the number of relationships between nodes, while the "Show" button is used to show on and show off the resulting pivot table, displayed below the graph.
 
