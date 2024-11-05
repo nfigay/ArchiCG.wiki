@@ -279,7 +279,7 @@ It comes with a specific toolbar which appears on the Left Panel and provides ac
 
 The ArchiCGEditor default tool panel provides access to many command allowing to quickly manipulate the graph, being for filtering or for edition, as reflected in the next figure.
 
-<img width="313" alt="image" src="https://github.com/user-attachments/assets/8a7af3f7-c2b9-454b-96e7-437b00fdc87d">
+<img width="311" alt="image" src="https://github.com/user-attachments/assets/ca5a8e56-f588-4be7-9323-50c39367f44f">
 
 The **“Create Node” button** creates a new node with Label and Node Type as defined in the panel. 
 
@@ -309,6 +309,8 @@ Property Type and Property Value fields can be used together for creating a prop
 The **“Filter Expression” field ** allows to give an expression that will be used for selecting graph elements corresponding to this expression when clicking the associated “Select” button. The used language is the one coming Cytoscape.js, and is reflected on the section “Filtering with filter expression”.
 
 The syntax of expressions is the one given by cytoscape.js. So let's refer to cytoscape.js (an hyperling is provided on the button of the toolbar) in order to see how to express the filters.
+
+The buttons 'nodes', 'edges' and 'eles' are impacting the expression, by applying the filter described in expression to nodes, edges or elements. When 'non' is selected, the filter is applied to the whole graph.
 
 Note: it is planned to assess introduction of other ways to filter, relying on graph query languages. If possible, it will be based on the emerging ISO standardized GQL. However, the idea is to wait for some on the shelves javascript components dealing with such languages in order to easily integrate them without too much development work.
 
