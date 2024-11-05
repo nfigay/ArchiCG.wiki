@@ -500,11 +500,9 @@ It allow to illustrate automotive industry, space industry, civilian aeronautic 
 
 This can support story telling, by manipulating the graph. In the future, it will be completed by ability to defined animations which can be played or by ways to associate playable story telling.
 
-<img width="315" alt="image" src="https://github.com/user-attachments/assets/e83e3322-b450-4bb6-863f-d3e5cde166fe">
-
+<img width="826" alt="image" src="https://github.com/user-attachments/assets/1468c37e-5769-4ab1-8b32-b389b70fa914">
 
 <img width="854" alt="image" src="https://github.com/user-attachments/assets/b82f30c3-4bb5-489b-ac3a-68450026529e">
-
 
 ## PivotTable
 
@@ -517,6 +515,8 @@ The current version is alpha.
 The potential usage for graph representation as matrix will be explored but also as way to perform some analytics relying on pivot table, similar to what worksheet office solutions provide.
 
 At this stage the associated toolbar associated is minimalistic.
+
+<img width="315" alt="image" src="https://github.com/user-attachments/assets/e83e3322-b450-4bb6-863f-d3e5cde166fe">
 
 
 
