@@ -1,3 +1,8 @@
+When opening ArchiCG, the open window comes with a top menu. Let's explore what it allows.
+
+<img width="1425" alt="image" src="https://github.com/user-attachments/assets/26fb0a6f-5f6e-4e29-8a77-c7e0d554ef1d">
+
+
 # About ArchiCG
 
 <img width="109" alt="image" src="https://github.com/user-attachments/assets/b9b3ecba-8bd8-4d51-b4f7-698db290122d">
