@@ -1,4 +1,4 @@
-# ArchiCG Technical Documentation
+# Introduction
 
 ### General Principles
 
