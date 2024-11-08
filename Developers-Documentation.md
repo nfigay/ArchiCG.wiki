@@ -54,6 +54,8 @@ This documentation serves as a foundation for structuring, developing, and envis
 
 For managing **compound graphs** (graphs with nested sub-graphs, or "parent-child" relationships), Cytoscape.js offers the `compound-collapse` extension, which allows users to collapse and expand compound nodes. This feature is useful for simplifying large, complex graphs by selectively hiding or showing details, improving readability and focus.
 
+**This extension availability was the main motivation for starting the development of ArchiCG, as ability to deal with nodes containing other graphs and allowing to draw them with accurate layout was not found in any other solution developed for the Web only.**
+
 #### Added Value
 
 1. **Interactivity and Customization**: Cytoscape.js supports rich, interactive features, such as drag-and-drop, zoom, pan, and animated transitions. Custom styles can be applied to nodes and edges, allowing for highly personalized graph appearances.
