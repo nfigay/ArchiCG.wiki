@@ -42,3 +42,11 @@ ArchiCG is designed as an **open-source tool** following **web standards** (HTML
      - **Stream-based** data management in place of static files.
 
 This documentation serves as a foundation for structuring, developing, and envisioning ArchiCG's re-engineering, ensuring maintainability and facilitating future expansion.
+
+# Components
+
+## Cytoscape.js
+
+## W2ui.js
+
+## Others
