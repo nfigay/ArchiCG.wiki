@@ -7,16 +7,16 @@ Let's break down the transition and explain the links between the directories.
 
 1. Current Project Structure
 Assume your current project looks something like this:
-`/archicg`
-`├── /src                     # Your source code`
-`│   ├── /components          # Reusable components (e.g., graph, UI elements)`
-`│   ├── /modules             # Language palettes, tools, etc.`
-`│   └── /utils               # Utility functions`
-`├── /public                  # Static assets (images, icons, etc.)`
-`├── /tests                   # Unit and integration tests`
-`├── /docs                    # Documentation files (for auto-generation)`
-`├── /dist                    # Distribution folder (build outputs)`
-`└── README.md                # Project documentation`
+`/archicg
+├── /src                     # Your source code
+│   ├── /components          # Reusable components (e.g., graph, UI elements)
+│   ├── /modules             # Language palettes, tools, etc.
+│   └── /utils               # Utility functions
+├── /public                  # Static assets (images, icons, etc.)
+├── /tests                   # Unit and integration tests
+├── /docs                    # Documentation files (for auto-generation)
+├── /dist                    # Distribution folder (build outputs)
+└── README.md                # Project documentation
 2. Transition Steps
 Step 1: Launch npm in your project directory
 
