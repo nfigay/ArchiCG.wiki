@@ -42,6 +42,10 @@ Jest (for testing):
 `npm install jest @babel/preset-env --save-dev`
 JSDoc (for documentation generation):
 `npm install jsdoc --save-dev`
+
+Obfuscator.io: 
+npm install javascript-obfuscator --save-dev
+
 These commands will install the necessary packages and place them inside the node_modules/ directory, and also record them in your package.json so that others working on the project can install the same dependencies with npm install.
 
 3. Setting Up Scripts in package.json
@@ -54,7 +58,8 @@ In the package.json file, add the following under the "scripts" section:
   `"build": "vite build",       // Runs Vite (build the project for production)`
   `"test": "jest",              // Runs Jest (execute tests)`
   `"lint": "eslint .",          // Runs ESLint (lint the project)`
-  `"docs": "jsdoc src"          // Generates docs using JSDoc`
+  `"docs": "jsdoc src",         // Generates docs using JSDoc`
+  `"obfuscate": "javascript-obfuscator dist --output dist/obfuscated"`
 `}`
 These scripts can be run from the command line with the following:
 `npm run start — Starts the Vite development server.`
@@ -62,6 +67,7 @@ These scripts can be run from the command line with the following:
 `npm run test — Runs tests using Jest.`
 `npm run lint — Lints your project using ESLint.`
 `npm run docs — Generates documentation using JSDoc.`
+`npm run build-and-obfuscate`
 Step 3: Reorganizing Your Files (if needed)
 
 At this stage, ensure that your existing files are organized according to the modern project structure.
@@ -127,6 +133,9 @@ Create a new directory at .github/workflows/, and then add the following ci.yml 
       `- name: Build project`
         `run: npm run build`
 
+`      - name: Obfuscate code`
+        `run: npm run obfuscate`
+
       `- name: Deploy to GitHub Pages (optional)`
         `if: github.ref == 'refs/heads/main'`
         `run: npm run deploy`
@@ -135,6 +144,7 @@ This GitHub Actions workflow will:
 * Install dependencies.
 * Run tests.
 * Run linting.
+* Obfuscate the final build code.
 * Build the project.
 When you push changes to the main branch, GitHub Actions will automatically trigger the CI pipeline.
 
