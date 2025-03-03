@@ -7,31 +7,23 @@ Let's break down the transition and explain the links between the directories.
 
 1. Current Project Structure
 Assume your current project looks something like this:
-
-bash
-Copier
-Modifier
-/archicg
-├── /src                     # Your source code
-│   ├── /components          # Reusable components (e.g., graph, UI elements)
-│   ├── /modules             # Language palettes, tools, etc.
-│   └── /utils               # Utility functions
-├── /public                  # Static assets (images, icons, etc.)
-├── /tests                   # Unit and integration tests
-├── /docs                    # Documentation files (for auto-generation)
-├── /dist                    # Distribution folder (build outputs)
-└── README.md                # Project documentation
+`/archicg`
+`├── /src                     # Your source code`
+`│   ├── /components          # Reusable components (e.g., graph, UI elements)`
+`│   ├── /modules             # Language palettes, tools, etc.`
+`│   └── /utils               # Utility functions`
+`├── /public                  # Static assets (images, icons, etc.)`
+`├── /tests                   # Unit and integration tests`
+`├── /docs                    # Documentation files (for auto-generation)`
+`├── /dist                    # Distribution folder (build outputs)`
+`└── README.md                # Project documentation`
 2. Transition Steps
 Step 1: Launch npm in your project directory
 
 Open a terminal in the root directory of your project (the /archicg directory).
 
-Run:
-
-bash
-Copier
-Modifier
-npm init -y
+Run: 
+`npm init -y`
 This will create a package.json file in your project’s root directory, initializing npm in your project.
 
 Now, npm is initialized and you have a package.json that will manage all dependencies for the project. It acts as the central place where all external packages (such as Vite, Jest, ESLint) and other configurations will be stored.
@@ -43,29 +35,13 @@ You can now install the modern tools for building, testing, and linting. These t
 From the root directory (/archicg), run the following commands to install:
 
 Vite (for bundling/building):
-
-bash
-Copier
-Modifier
-npm install vite --save-dev
+`npm install vite --save-dev`
 ESLint (for linting):
-
-bash
-Copier
-Modifier
-npm install eslint --save-dev
+`npm install eslint --save-dev`
 Jest (for testing):
-
-bash
-Copier
-Modifier
-npm install jest @babel/preset-env --save-dev
+`npm install jest @babel/preset-env --save-dev`
 JSDoc (for documentation generation):
-
-bash
-Copier
-Modifier
-npm install jsdoc --save-dev
+`npm install jsdoc --save-dev`
 These commands will install the necessary packages and place them inside the node_modules/ directory, and also record them in your package.json so that others working on the project can install the same dependencies with npm install.
 
 3. Setting Up Scripts in package.json
@@ -73,103 +49,93 @@ Once the dependencies are installed, you need to set up scripts that allow you t
 
 In the package.json file, add the following under the "scripts" section:
 
-json
-Copier
-Modifier
-"scripts": {
-  "start": "vite",             // Runs Vite (start the dev server)
-  "build": "vite build",       // Runs Vite (build the project for production)
-  "test": "jest",              // Runs Jest (execute tests)
-  "lint": "eslint .",          // Runs ESLint (lint the project)
-  "docs": "jsdoc src"          // Generates docs using JSDoc
-}
+`"scripts": {`
+  `"start": "vite",             // Runs Vite (start the dev server)`
+  `"build": "vite build",       // Runs Vite (build the project for production)`
+  `"test": "jest",              // Runs Jest (execute tests)`
+  `"lint": "eslint .",          // Runs ESLint (lint the project)`
+  `"docs": "jsdoc src"          // Generates docs using JSDoc`
+`}`
 These scripts can be run from the command line with the following:
-
-npm run start — Starts the Vite development server.
-npm run build — Builds the project for production (outputs to dist/).
-npm run test — Runs tests using Jest.
-npm run lint — Lints your project using ESLint.
-npm run docs — Generates documentation using JSDoc.
+`npm run start — Starts the Vite development server.`
+`npm run build — Builds the project for production (outputs to dist/).`
+`npm run test — Runs tests using Jest.`
+`npm run lint — Lints your project using ESLint.`
+`npm run docs — Generates documentation using JSDoc.`
 Step 3: Reorganizing Your Files (if needed)
 
 At this stage, ensure that your existing files are organized according to the modern project structure.
 
 For example:
 
-Move your existing source code into the /src/ folder.
-Place static assets (like images or icons) inside the /public/ folder.
-Keep any test files inside /tests/ (and create Jest test files here).
-Add jsdoc comments to your code if you plan to use JSDoc to generate documentation.
+* Move your existing source code into the /src/ folder.
+* Place static assets (like images or icons) inside the /public/ folder.
+* Keep any test files inside /tests/ (and create Jest test files here).
+* Add jsdoc comments to your code if you plan to use JSDoc to generate documentation.
 Directory Example After Transition:
-bash
-Copier
-Modifier
-/archicg
-├── /src
-│   ├── /components          # Reusable components (e.g., graph, UI elements)
-│   ├── /modules             # Language palettes, tools, etc.
-│   └── /utils               # Utility functions
-├── /public                  # Static assets (images, icons, etc.)
-├── /tests                   # Unit and integration tests (Jest files)
-├── /docs                    # Documentation files (generated by JSDoc)
-├── /dist                    # Distribution folder (build outputs)
-├── package.json             # Project metadata and dependencies
-├── package-lock.json        # Lock file to ensure consistent dependencies
-├── vite.config.js           # Vite configuration file
-└── README.md                # Project documentation
+`/archicg`
+`├── /src`
+`│   ├── /components          # Reusable components (e.g., graph, UI elements)`
+`│   ├── /modules             # Language palettes, tools, etc.`
+`│   └── /utils               # Utility functions`
+`├── /public                  # Static assets (images, icons, etc.)`
+`├── /tests                   # Unit and integration tests (Jest files)`
+`├── /docs                    # Documentation files (generated by JSDoc)`
+`├── /dist                    # Distribution folder (build outputs)`
+`├── package.json             # Project metadata and dependencies`
+`├── package-lock.json        # Lock file to ensure consistent dependencies`
+`├── vite.config.js           # Vite configuration file`
+`└── README.md                # Project documentation`
 Step 4: Add GitHub Actions for CI/CD
 
 Now that your project is set up with modern tools, you can set up GitHub Actions for continuous integration (CI).
 
 Create a new directory at .github/workflows/, and then add the following ci.yml file for basic CI setup:
 
-yaml
-Copier
-Modifier
-name: CI Pipeline
+`name: CI Pipeline`
 
-on:
-  push:
-    branches:
-      - main
-  pull_request:
-    branches:
-      - main
+`on:`
+  `push:`
+    `branches:`
+      `- main`
+  `pull_request:`
+    `branches:`
+      `- main`
 
-jobs:
-  build:
-    runs-on: ubuntu-latest
+`jobs:`
+  `build:`
+    `runs-on: ubuntu-latest`
 
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v2
+    `steps:`
+      `- name: Checkout code`
+        `uses: actions/checkout@v2`
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v2
-        with:
-          node-version: '14'
+      `- name: Set up Node.js`
+        `uses: actions/setup-node@v2`
+        `with:`
+          `node-version: '14'`
 
-      - name: Install dependencies
-        run: npm install
+      `- name: Install dependencies`
+        `run: npm install`
 
-      - name: Run tests
-        run: npm run test
+      `- name: Run tests`
+        `run: npm run test`
 
-      - name: Run linting
-        run: npm run lint
+      `- name: Run linting`
+        `run: npm run lint`
 
-      - name: Build project
-        run: npm run build
+      `- name: Build project`
+        `run: npm run build`
 
-      - name: Deploy to GitHub Pages (optional)
-        if: github.ref == 'refs/heads/main'
-        run: npm run deploy
+      `- name: Deploy to GitHub Pages (optional)`
+        `if: github.ref == 'refs/heads/main'`
+        `run: npm run deploy`
 This GitHub Actions workflow will:
 
-Install dependencies.
-Run tests.
-Run linting.
-Build the project.
+* Install dependencies.
+* Run tests.
+* Run linting.
+* Build the project.
 When you push changes to the main branch, GitHub Actions will automatically trigger the CI pipeline.
 
 Final Thoughts:
