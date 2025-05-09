@@ -30,7 +30,7 @@ ArchiCG is aiming at supporting the development of innovative features and appro
 - [Cartography](./cartography)
 - [IDentity cards](./identity-cards)
 - [Visual polyglot model element](./Visual-polyglot-model-element)
-- [Strong numerical data typing for simulation and analysis](./Visual-polyglot-model-element)
+- [Strong numerical data typing for simulation and analysis](./Introducing-Mathjs)
 
 ## Chapter 4: For researchers
 
